@@ -1,0 +1,61 @@
+# Scene map (sentence numbers match tools/align_vo.py splitting of 2_vo_only.txt)
+
+Format: sentences | type | what appears | sfx cue
+
+- [0-1] map: Cam on Russia, Moscow dot; stamp 1240; red fire icon on the big city next door | W(0,'twelve')
+- [2-2] data: World pictogram: one sixth of land filled red; guide points | W(2,'sixth')
+- [3-8] char: Six quick tableaus, one per line: Viking (3), Mongol collector (4), Terrible tsar (5), swamp capital (6), toppled crown (7), 27 million counter (8) | W(4,'Mongol') pop, W(7,'revolution') whoosh
+- [9-11] data: Counter: 11 time zones, then '1000+ years' ticking | W(9,'Eleven') pop
+- [12-16] data: loopDia: Grab land, Tighten grip, Crack, Somebody new; one step per sentence | W(13,'Grab') pop x4
+- [17-19] map: Slow pull-out from Moscow to Novgorod region; stamp 862 | W(19,'Let') soft
+- [20-24] char: hall: tribal envoys argue, then send a message; bubble 'Come and rule us' | W(23,'rich') pop
+- [25-28] char: field: Rurik (fur cap) slides in, name tag; question mark over him on 'Allegedly' | W(26,'Allegedly') pop
+- [29-32] map: Route Novgorod to Kiev (882), Rus fill, trade line to Constantinople; stamp 882 | W(30,'Rus') soft
+- [33-39] char: tent: Vladimir with envoys; bubbles Islam / no alcohol, Constantinople churches; 'Sold.' on 39 | W(39,'Sold') pop
+- [40-41] char: garden: baptism in river, cross prop; stamp 988 to 1917 tick | W(40,'baptized') soft
+- [42-45] data: Pictogram: one realm splits into many; 'Big mistake' in red | W(45,'Big') thud_small
+- [46-53] map: Mongol route: east edge to Ryazan, Vladimir, Moscow, Kiev; stamps 1237 to 1240; cities flip to dark | W(46,'riders') whoosh, W(51,'Kiev') clunk
+- [54-57] char: throne: khan seated, prince bows; caption 'the Yoke' | W(56,'Golden') pop
+- [58-62] char: market: skit between khan and prince, hand pocketing coin | W(61,'cut') pop
+- [63-68] map: Moscow zoom; coin icon, 'Moneybag' tag 1325; Church icon travels Vladimir to Moscow | W(64,'Moneybag') pop
+- [69-72] char: field: Kulikovo clash, Mongol banner retreats; then Moscow fire prop (1382) | W(72,'Ouch') thud_small
+- [73-75] map: Muscovy polygons grow 1462 to 1478; Novgorod dot absorbed | W(75,'Novgorod') soft
+- [76-80] char: field: two armies face each other over a river; bubbles; Mongols walk away | W(79,'left') whoosh
+- [81-84] char: palace: Ivan III + Byzantine princess, crown prop; tag 'Third Rome' | W(82,'Third') pop
+- [85-87] char: palace: coronation of Ivan IV, stamp 1547, 'first ever' tag | W(87,'first') pop
+- [88-89] map: Volga route to Kazan 1552, Astrakhan, arrow east to Siberia | W(89,'Kazan') soft
+- [90-97] char: dusk: black-robed guards (oprichnina), Novgorod burning, Saint Basil's prop | W(94,'Novgorod') thud
+- [98-101] char: palace: Ivan with staff, young prince falls (rotate about feet), no gore | W(99,'died') thud_small
+- [102-104] data: Timeline bar 862 to 1598, final tick turns red; 'line ends' | W(104,'over') clunk
+- [105-109] char: street: famine crowd, two pretenders (kid cfg) each shouting 'I'm Dmitri' | W(109,'really') pop
+- [110-111] map: Moscow, Polish arrows in 1610; militia arrows out 1612 | W(111,'threw') whoosh
+- [112-115] char: throne: small Michael Romanov, crown; counter '304 years' | W(115,'three') pop
+- [116-119] char: hall: very tall Peter beside normal people; stamp 1682 | W(117,'six') pop
+- [120-122] map: Route Moscow to Amsterdam 1697 with ship icon | W(121,'left') whoosh
+- [123-128] char: market: Peter with scissors, noble with beard, skit bubbles, coin tax | W(128,'Pay') pop
+- [129-134] map: Baltic: Saint Petersburg dot 1703, Poltava 1709, stamp 1721 'Empire'; ships | W(133,'emperor') clunk
+- [135-138] char: palace: Catherine and guards, Peter III falls; stamp 1762 | W(137,'died') thud_small
+- [139-142] map: Crimea 1783 fill; Poland carve-up polygon; stamp 1783 | W(140,'Crimea') soft
+- [143-144] data: Pictogram: many serf figures under a landlord icon | W(144,'millions') pop
+- [145-152] map: Napoleon route west to Moscow 1812, fire dot, retreat line fading; stamp 1812 to 1814 Paris | W(147,'burned') thud
+- [153-157] data: 23 million pplP; then crossed-out chain; stamp 1861 | W(153,'twenty-three') pop
+- [158] map: Trans-Siberian line drawn Moscow to Pacific 1891 | W(158,'Trans-Siberian') soft
+- [159-164] char: palace: Nicholas, Duma bubble, Rasputin small tag | W(164,'Rasputin') pop
+- [165-167] data: '1914' stamp; millions drafted pictogram; empty bread icons | W(167,'Millions') pop
+- [168-172] char: night: strikes, soldiers lower rifles, crown falls; stamp 1917 | W(169,'gave') thud_small
+- [173-177] char: hall: Lenin with red banner; dark room, closed door (nothing graphic) 1918 | W(173,'November') clunk
+- [178-179] map: USSR territory fill red, stamp 1922; Lenin to Stalin tags | W(178,'Soviet') clunk
+- [180-185] data: Collective farm pictogram; famine 'millions'; 700,000 icons; Gulag | W(184,'seven') pop
+- [186-189] map: 1939 pact line, then 1941 invasion arrows to Moscow | W(188,'June') thud
+- [190-193] char: Stalingrad ruins; German army surrenders 1943; flag over Berlin 1945 | W(192,'surrendered') clunk
+- [194-196] data: 27 million: SMASH reveal in red, then range 22 to 27 caption | W(195,'twenty-two') thud
+- [197-200] char: Cold War: bomb prop, satellite, spaceman | W(199,'satellite') pop
+- [201-205] map: USSR splits into 15; flag lowered stamp 1991 | W(204,'flag') whoosh
+- [206-209] map: Russia: 2000, 2014 Crimea, 2022 Ukraine (neutral, labels only) | W(208,'Crimea') soft
+- [210-215] data: Recap loopDia with icons | W(215,'loop') pop
+- [216-219] data: Four words pop one by one: Expand, Squeeze, Crack, Rebuild | W(216,'Expand') pop x4
+- [220-223] char: Bookend tableaus: swamp city, burned Moscow, flag, outpost 1240 | W(223,'outpost') soft
+- [224-226] map: Russia whole, 11 time zones label | W(224,'largest') soft
+- [227-229] char: Herder on horse (horseP), 'Click here' tag | W(229,'Click') pop
+
+Sentence list: see sentences.txt
